@@ -13,20 +13,20 @@
       "developerName": "bggRGjQaUbCoE",
       "subtitle": "哔哩哔哩第三方客户端",
       "version": "2.2.2",
-      "versionDate": "2026-12-30T06:08:53Z",
-      "versionDescription": "修复直播间点赞 #3857\r\n修复 #3831 #3842 #3847\r\n修复重载评论时回顶 #3867\r\n修复 bug #3879 by @qianyouwu\r\n修复`粗体`跟随自定义字体粗细 #3805\r\n修复 DLNA, test #3822 by @qwe795138426\r\n修复 iOS 27 滑动卡顿 #3886 by @yddxyi\r\n修复下载文件写入方式 #3827 by @huocai250\r\n修复动态加载检查 offset #3828 by @huocai250\r\n修复登录输入时错误隐藏输入法 #3869 by @xiaquwan1001\r\n修复图片大图链接，支持关闭查看大图时显示加载进度条 #3868\r\n修复 WBI key #3826 by @huocai250 #3889 by @MiohalationM\r\n修复空检查 #3875 by @MiohalationM #3891 by @xiaquwan1001\r\n修复返回上一个视频后，晚到的播放地址不再替换当前视频 #3830 by @ShionjiArt\r\n\r\n桌面端隐藏标题栏时支持拖拽窗口 #3367\r\n增加 AppStream metainfo 文件 #3834 by @guoyunhe\r\n番剧复制链接时可选是否带播放进度 #3862 by @mmy-001\r\n本地黑名单UID框支持换行符分隔导入多条UID #3839 by @AoiAihana\r\n搜索放开结束时间可选范围，自动重置未改动起始时间 #3860 by @Alann454",
-      "downloadURL": "https://github.com/bggRGjQaUbCoE/PiliPlus/releases/download/2.2.2-pre3/PiliPlus_ios_2.2.2%2B5765.ipa",
+      "versionDate": "2027-01-02T09:30:38Z",
+      "versionDescription": "支持离线听音频\r\n支持只缓存视频音频\r\n支持自动刷新账号 Token\r\n支持拖拽动态页面调整布局\r\n合集列表支持缓存所有分 P\r\n媒体通知添加切换上/下一个按钮\r\n缓存画质持久化 #3925 by @vvv667\r\n支持极验v4登录验证 #3766 by @a2722\r\n桌面端隐藏标题栏时支持拖拽窗口 #3367\r\n直播支持长按点赞点亮灯牌 #3776 co-by @Rim-World\r\n支持复制直播弹幕/SC 文本 #3729 by @SummerRay160\r\n增加 AppStream metainfo 文件 #3834 by @guoyunhe\r\n番剧复制链接时可选是否带播放进度 #3862 by @mmy-001\r\n支持仅分 P 自动连播 #3929 by @QuantumStudioOfficial\r\nLinux 迁移至 webkit_webview #3939 by @Tobiichi-Origuchi\r\n本地黑名单UID框支持换行符分隔导入多条UID #3839 by @AoiAihana\r\n搜索放开结束时间可选范围，自动重置未改动起始时间 #3860 by @Alann454\r\n其他\r\n\r\n修复 #3611 #3836 #3847\r\n修复视频 CDN 链接\r\n修复重载评论时回顶 #3867\r\n修复 bug #3879 by @qianyouwu\r\n修复`粗体`跟随自定义字体粗细 #3805\r\n修复 cdn 匹配 #3914 by @huocai250\r\n修复 HTTP/2 #3712 by @wulian-blink\r\n修复清除媒体通知 #3918 by @huocai250\r\n修复主页侧栏 #3608 by @milk2715093695\r\n修复 iOS 27 滑动卡顿 #3886 by @yddxyi\r\n修复 DLNA, test #3822 by @q...",
+      "downloadURL": "https://github.com/bggRGjQaUbCoE/PiliPlus/releases/download/2.2.2/PiliPlus_ios_2.2.2%2B5791.ipa",
       "localizedDescription": "哔哩哔哩第三方开源 iOS 客户端 (PiliPlus)，界面清爽，支持多种自定配置。",
       "iconURL": "https://raw.githubusercontent.com/bggRGjQaUbCoE/PiliPlus/main/android/app/src/main/ic_launcher-playstore.png",
       "tintColor": "FB7299",
-      "size": 25433314,
+      "size": 25446239,
       "versions": [
         {
           "version": "2.2.2",
-          "date": "2026-12-30T06:08:53Z",
-          "downloadURL": "https://github.com/bggRGjQaUbCoE/PiliPlus/releases/download/2.2.2-pre3/PiliPlus_ios_2.2.2%2B5765.ipa",
-          "size": 25433314,
-          "localizedDescription": "修复直播间点赞 #3857\r\n修复 #3831 #3842 #3847\r\n修复重载评论时回顶 #3867\r\n修复 bug #3879 by @qianyouwu\r\n修复`粗体`跟随自定义字体粗细 #3805\r\n修复 DLNA, test #3822 by @qwe795138426\r\n修复 iOS 27 滑动卡顿 #3886 by @yddxyi\r\n修复下载文件写入方式 #3827 by @huocai250\r\n修复动态加载检查 offset #3828 by @huocai250\r\n修复登录输入时错误隐藏输入法 #3869 by @xiaquwan1001\r\n修复图片大图链接，支持关闭查看大图时显示加载进度条 #3868\r\n修复 WBI key #3826 by @huocai250 #3889 by @MiohalationM\r\n修复空检查 #3875 by @MiohalationM #3891 by @xiaquwan1001\r\n修复返回上一个视频后，晚到的播放地址不再替换当前视频 #3830 by @ShionjiArt\r\n\r\n桌面端隐藏标题栏时支持拖拽窗口 #3367\r\n增加 AppStream metainfo 文件 #3834 by @guoyunhe\r\n番剧复制链接时可选是否带播放进度 #3862 by @mmy-001\r\n本地黑名单UID框支持换行符分隔导入多条UID #3839 by @AoiAihana\r\n搜索放开结束时间可选范围，自动重置未改动起始时间 #3860 by @Alann454"
+          "date": "2027-01-02T09:30:38Z",
+          "downloadURL": "https://github.com/bggRGjQaUbCoE/PiliPlus/releases/download/2.2.2/PiliPlus_ios_2.2.2%2B5791.ipa",
+          "size": 25446239,
+          "localizedDescription": "支持离线听音频\r\n支持只缓存视频音频\r\n支持自动刷新账号 Token\r\n支持拖拽动态页面调整布局\r\n合集列表支持缓存所有分 P\r\n媒体通知添加切换上/下一个按钮\r\n缓存画质持久化 #3925 by @vvv667\r\n支持极验v4登录验证 #3766 by @a2722\r\n桌面端隐藏标题栏时支持拖拽窗口 #3367\r\n直播支持长按点赞点亮灯牌 #3776 co-by @Rim-World\r\n支持复制直播弹幕/SC 文本 #3729 by @SummerRay160\r\n增加 AppStream metainfo 文件 #3834 by @guoyunhe\r\n番剧复制链接时可选是否带播放进度 #3862 by @mmy-001\r\n支持仅分 P 自动连播 #3929 by @QuantumStudioOfficial\r\nLinux 迁移至 webkit_webview #3939 by @Tobiichi-Origuchi\r\n本地黑名单UID框支持换行符分隔导入多条UID #3839 by @AoiAihana\r\n搜索放开结束时间可选范围，自动重置未改动起始时间 #3860 by @Alann454\r\n其他\r\n\r\n修复 #3611 #3836 #3847\r\n修复视频 CDN 链接\r\n修复重载评论时回顶 #3867\r\n修复 bug #3879 by @qianyouwu\r\n修复`粗体`跟随自定义字体粗细 #3805\r\n修复 cdn 匹配 #3914 by @huocai250\r\n修复 HTTP/2 #3712 by @wulian-blink\r\n修复清除媒体通知 #3918 by @huocai250\r\n修复主页侧栏 #3608 by @milk2715093695\r\n修复 iOS 27 滑动卡顿 #3886 by @yddxyi\r\n修复 DLNA, test #3822 by @q..."
         },
         {
           "version": "2.2.1",
